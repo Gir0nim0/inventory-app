@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inventory – Support</title>
+<style>
+  :root { --petrol: #1E5A5A; --text: #1D1D1B; --muted: #55554F; --bg: #FBFAF7; --line: #E3E1DA; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  header { background: var(--petrol); color: #fff; padding: 28px 20px; }
+  header .wrap { display: flex; align-items: center; gap: 16px; }
+  header svg { flex: none; border-radius: 14px; }
+  header h1 { margin: 0; font-size: 26px; line-height: 1.2; }
+  header p { margin: 4px 0 0; opacity: .85; font-size: 15px; }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  main { padding: 24px 20px 48px; }
+  h2 { font-size: 20px; margin: 32px 0 8px; color: var(--petrol); }
+  a { color: var(--petrol); }
+  .kontakt { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+  .kontakt a.knopf { display: inline-block; margin-top: 8px; background: var(--petrol); color: #fff; text-decoration: none; padding: 12px 18px; border-radius: 10px; font-weight: 600; }
+  details { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; margin: 10px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { margin: 10px 0 2px; }
+  nav { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 15px; color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <svg viewBox="0 0 100 100" width="56" height="56" aria-hidden="true"><rect width="100" height="100" fill="#1E5A5A"/><g fill="#E9EFEE"><rect x="16" y="34" width="68" height="4" rx="2"/><rect x="16" y="58" width="68" height="4" rx="2"/><rect x="16" y="82" width="68" height="4" rx="2"/><rect x="22" y="20" width="13" height="14" rx="2"/><rect x="40" y="20" width="13" height="14" rx="2"/><rect x="58" y="20" width="13" height="14" rx="2"/><rect x="22" y="44" width="13" height="14" rx="2"/><rect x="40" y="44" width="13" height="14" rx="2"/></g><rect x="22" y="68" width="13" height="14" rx="2" fill="#F2994A"/></svg>
+    <div>
+      <h1>Inventory</h1>
+      <p>Vorräte und Hausapotheke im Blick – Support &amp; Kontakt</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <p>Inventory hilft dir, Vorratsschrank und Hausapotheke zu verwalten: Barcode scannen, Haltbarkeit im Blick behalten und rechtzeitig erinnert werden – auf Wunsch gemeinsam mit anderen im Haushalt.</p>
+
+  <h2>Kontakt</h2>
+  <div class="kontakt">
+    Fragen, Fehler oder Ideen? Am schnellsten geht es direkt in der App über <strong>Einstellungen → Fehler, Wünsche &amp; Feedback</strong>. Meine Antwort findest du dann unter <strong>Einstellungen → Meine Meldungen</strong>.<br>
+    Oder per E-Mail:<br>
+    <a class="knopf" href="mailto:jan.juergens09121985@icloud.com?subject=Inventory%20Support">jan.juergens09121985@icloud.com</a>
+  </div>
+
+  <h2>Häufige Fragen</h2>
+
+  <details>
+    <summary>Wie teile ich meinen Vorrat mit jemandem?</summary>
+    <p>Öffne in der App <em>Einstellungen → Gemeinsamer Vorrat → Einladen</em> und schicke die Einladung, zum Beispiel per Nachrichten. Die andere Person tippt auf den Link und nimmt an. Beide brauchen die App und ein iCloud-Konto. Trag als eingeladene Person am besten erst nach dem Annehmen eigene Artikel ein.</p>
+  </details>
+
+  <details>
+    <summary>Meine Einträge erscheinen nicht auf dem anderen Gerät.</summary>
+    <p>Prüfe, ob du auf beiden iPhones bei iCloud angemeldet bist und iCloud Drive eingeschaltet ist. Der Abgleich dauert meist nur Sekunden, kann bei schlechter Verbindung aber etwas länger brauchen. Ein Neustart der App hilft oft.</p>
+  </details>
+
+  <details>
+    <summary>Warum wird ein Produkt nach dem Scan nicht erkannt?</summary>
+    <p>Die Produktdaten kommen aus der freien Datenbank Open Food Facts. Nicht jedes Produkt ist dort eingetragen. Du kannst den Namen dann selbst eingeben – beim nächsten Scan kennt die App das Produkt.</p>
+  </details>
+
+  <details>
+    <summary>Wird das Mindesthaltbarkeitsdatum über den Barcode erkannt?</summary>
+    <p>Nein, der normale Barcode enthält nur die Produktnummer. Das Datum liest die App per Kamera von der Packung ab, oder du wählst es schnell aus. Bei verschreibungspflichtigen Medikamenten steckt das Verfalldatum dagegen im quadratischen DataMatrix-Code und wird automatisch übernommen.</p>
+  </details>
+
+  <details>
+    <summary>Was bedeutet „Aufbrauchen bis“ in der Hausapotheke?</summary>
+    <p>Manche Medikamente, etwa Säfte, sind nach dem Öffnen nur begrenzt haltbar. Markierst du eine Packung als angebrochen, berechnet die App das Datum, bis wann sie aufgebraucht sein sollte. Maßgeblich ist immer das frühere der beiden Daten. Die App ersetzt keine Beratung durch Arzt oder Apotheke.</p>
+  </details>
+
+  <details>
+    <summary>Wo liegen meine Daten?</summary>
+    <p>Nur auf deinem iPhone und in deinem eigenen iCloud-Konto. Ich als Entwickler habe keinen Zugriff darauf. Details stehen in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+  </details>
+
+  <details>
+    <summary>Was kostet die App?</summary>
+    <p>Nichts. Inventory ist kostenlos, ohne Werbung, ohne Abo und ohne In-App-Käufe.</p>
+  </details>
+
+  <nav>
+    <a href="datenschutz.html">Datenschutzerklärung</a> · Produktdaten von <a href="https://world.openfoodfacts.org">Open Food Facts</a> (ODbL)
+  </nav>
+</main>
+</body>
+</html>
